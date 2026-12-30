@@ -1,0 +1,16 @@
+{
+  "name": "oodooit-app",
+  "version": "1.1.0",
+  "description": "ooDOOIT Android app (No API Key: Quick Chat + Offline Tesseract OCR)",
+  "private": true,
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}

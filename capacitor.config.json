@@ -1,0 +1,8 @@
+{
+  "appId": "id.oodooit.app",
+  "appName": "ooDOOIT",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
